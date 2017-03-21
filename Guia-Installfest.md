@@ -19,8 +19,20 @@ Durante a instalação, é ideal que o voluntário sente com o usuário e expliq
 
 No caso de terem muitos usuários na fila da instalação, não há necessidade de ficar o tempo todo com o usuário, mas ainda é ideal explicar os passos da instalação para que entenda o processo. 
 
+## Extras
 
-## Problemas conhecidos
+### Lista fácil de ISOs
+
+- [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
+- [Fedora 25](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso)
+
+### Copiando a ISO para o Pendrive
+
+1. Descobrindo onde está o pendrive
+
+    dd if="caminhodaiso.iso" of="/dev/sdb" 
+
+### Problemas conhecidos
 
 - [X Server do Manjaro não sobe em LiveCD com Driver da NVidia (Dell)](https://www.reddit.com/r/ManjaroLinux/comments/5wpdj6/unable_to_install_manjaro_on_my_asus_laptop_live/)
 - [Windows não vê GRUB como BootManager principal (Acer)](https://askubuntu.com/questions/235567/windows-8-removes-grub-as-default-boot-manager/683657)
