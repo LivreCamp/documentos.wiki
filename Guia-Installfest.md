@@ -26,11 +26,16 @@ No caso de terem muitos usuários na fila da instalação, não há necessidade 
 - [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
 - [Fedora 25](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso)
 
-### Copiando a ISO para o Pendrive
+### Copiando a ISO para o USB
 
-1. Descobrindo onde está o pendrive
+Com o pendrive plugado no computador, precisamos descobrir por qual nome ele foi reconhecido pelo sistema. Para tal, utilizaremos o **fdisk**.
 
-    dd if="caminhodaiso.iso" of="/dev/sdb" 
+    $ sudo fdisk -l 
+
+O comando listará todos os discos reconhecidos pelo computador. Procure onde qual deles é o USB e veja por qual caminho ele está identificado. Este deverá ser do formato **/dev/sdX**. Para gravar a imagem no USB, utilizaremos o **dd**: 
+
+    $ dd if="caminhodaiso.iso" of="/dev/sdX"
+
 
 ### Problemas conhecidos
 
