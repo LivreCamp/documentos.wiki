@@ -1,0 +1,26 @@
+# Guia do Installfest
+
+Esta página definirá os guidelines para os voluntários do installfest.
+Deve-se estabelecer normas de conduta e procedimentos que visem, em primeiro lugar, padronizar as instalações de forma que qualquer voluntário possa ajudar qualquer calouro em caso de problemas, e que minimizem o risco de erros/danos durante o processo de instalação.
+
+## Preparação anterior
+
+O voluntário fica responsável por baixar a ISO e passa-la para o pendrive. Caso necessite de ajuda ou não tenha como baixar as imagens, o processo poderá ser feito com o grupo responsável pelo evento, meia hora antes do evento começar.
+
+O voluntário tem autonomia para escolher qual distro usar, dentre as distribuições escolhidas para aquele evento. Recomenda-se usar distribuições de fácil instalação e/ou amplamente conhecidas por conta de possíveis problemas que serão encontrados durante o evento.
+
+## Sobre o dia do evento
+
+Aconselha-se que cada voluntário escolha apenas uma pessoa para auxiliar por vez (baseado em sua opção de distribuição). É importante explicar para o usuário o processo de instalação, o que será feito na máquina, o que acontecerá com a instalação prévia do Windows (caso exista) e pedir a assinatura do **termo de compromisso** antes que a instalação comece. A assinatura do termo garante que o usuário está ciente dos riscos da instalação e é responsável pela sua máquina, preservando o voluntário.
+
+## Conduta durante a instalação
+
+Durante a instalação, é ideal que o voluntário sente com o usuário e explique cada passo do processo. Queremos que o usuário saia do evento e saiba o que foi feito, assim como saiba como reproduzir no futuro, caso necessário. 
+
+No caso de terem muitos usuários na fila da instalação, não há necessidade de ficar o tempo todo com o usuário, mas ainda é ideal explicar os passos da instalação para que entenda o processo. 
+
+
+## Problemas conhecidos
+
+- [X Server do Manjaro não sobe em LiveCD com Driver da NVidia (Dell)](https://www.reddit.com/r/ManjaroLinux/comments/5wpdj6/unable_to_install_manjaro_on_my_asus_laptop_live/)
+- [Windows não vê GRUB como BootManager principal (Acer)](https://askubuntu.com/questions/235567/windows-8-removes-grub-as-default-boot-manager/683657)
