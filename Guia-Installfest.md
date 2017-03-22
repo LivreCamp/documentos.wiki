@@ -1,5 +1,3 @@
-# Guia do Installfest
-
 Esta página definirá os guidelines para os voluntários do installfest.
 Deve-se estabelecer normas de conduta e procedimentos que visem, em primeiro lugar, padronizar as instalações de forma que qualquer voluntário possa ajudar qualquer calouro em caso de problemas, e que minimizem o risco de erros/danos durante o processo de instalação.
 
@@ -23,10 +21,17 @@ No caso de terem muitos usuários na fila da instalação, não há necessidade 
 
 ### Lista fácil de ISOs
 
-- [Fedora 25](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-x86_64-CHECKSUM))
-- Debian 8 [i386](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) / [amd64](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso)
-- Manjaro amd64 [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso.sha1))
-- [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
+- Fedora 25
+	- 32: [GNOME](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/i386/iso/Fedora-Workstation-Live-i386-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-i386-CHECKSUM)) / [CINNAMON](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Spins/i386/iso/Fedora-Cinnamon-Live-i386-25-1.3.iso) ([checksum](https://spins.fedoraproject.org/static/checksums/Fedora-Spins-25-1.3-i386-CHECKSUM))
+	- 64: [GNOME](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-x86_64-CHECKSUM)) / [CINNAMON](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Spins/x86_64/iso/Fedora-Cinnamon-Live-x86_64-25-1.3.iso) ([checksum](https://spins.fedoraproject.org/static/checksums/Fedora-Spins-25-1.3-x86_64-CHECKSUM))
+- Debian 8 
+	- 32: [ISO](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/SHA512SUMS))
+	- 64: [ISO](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/SHA512SUMS))
+- Manjaro
+	- 32: [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-i686.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-i686.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-i686.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-i686.iso.sha1))
+	- 64: [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso.sha1))
+- Ubuntu
+	- 64: [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
 
 ### Verificando integridade da ISO
 
