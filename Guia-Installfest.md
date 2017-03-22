@@ -23,9 +23,35 @@ No caso de terem muitos usuários na fila da instalação, não há necessidade 
 
 ### Lista fácil de ISOs
 
+- [Fedora 25](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-x86_64-CHECKSUM))
+- Debian 8 [i386](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) / [amd64](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso)
+- Manjaro amd64 [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso.sha1))
 - [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04.2/ubuntu-16.04.2-desktop-amd64.iso)
-- [Fedora 25](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso)
-- Debian 8 ( [i386](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) / [amd64](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso) )
+
+### Verificando integridade da ISO
+
+Quando baixamos arquivos grandes, é comum que alguns pacotes sejam perdidos no meio do caminho e o arquivo chegue corrompido. Isso é problemático principalmente para ISOs porque ele pode se mostrar corrompido já em uma fase final de instalação. Para verificar a integridade das imagens que você baixou, siga as instruções abaixo:
+
+#### Fedora
+
+1. Baixe a chave da **Lista fácil de ISOs** no mesmo diretório que a imagem
+2. Abra o terminal e navegue até o diretório onde baixou ambos os arquivos
+3. Importe as chaves GPG do Fedora:
+	- ````$ curl https://getfedora.org/static/fedora.gpg | gpg --import````
+4. Verifique se o arquivo **checksum** é válido. O arquivo deve ter uma boa assinatura de pelo menos uma das chaves.
+	- ````$ gpg --verify-files *-CHECKSUM````
+5. Com o **checksum** verificado, vamos ver se ele coincide com o da imagem:
+	- ````$ gpg --verify-files *-CHECKSUM````
+
+Se a saída indica que o arquivo é válido, ele está pronto para uso. 
+
+#### Manjaro
+
+1. Baixe a chave da **Lista fácil de ISOs** no mesmo diretório que a imagem
+2. Abra o terminal e navegue até o diretório onde baixou ambos os arquivos
+3. Verifique se o arquivo é válido:
+	- ````$ sha1sum -c manjaro*.sha1````
+
 
 ### Copiando a ISO para o USB
 
