@@ -24,9 +24,11 @@ No caso de terem muitos usuários na fila da instalação, não há necessidade 
 - Fedora 25
 	- 32: [GNOME](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/i386/iso/Fedora-Workstation-Live-i386-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-i386-CHECKSUM)) / [CINNAMON](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Spins/i386/iso/Fedora-Cinnamon-Live-i386-25-1.3.iso) ([checksum](https://spins.fedoraproject.org/static/checksums/Fedora-Spins-25-1.3-i386-CHECKSUM))
 	- 64: [GNOME](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-25-1.3.iso) ([checksum](https://getfedora.org/pt_BR/static/checksums/Fedora-Workstation-25-1.3-x86_64-CHECKSUM)) / [CINNAMON](https://download.fedoraproject.org/pub/fedora/linux/releases/25/Spins/x86_64/iso/Fedora-Cinnamon-Live-x86_64-25-1.3.iso) ([checksum](https://spins.fedoraproject.org/static/checksums/Fedora-Spins-25-1.3-x86_64-CHECKSUM))
-- Debian 8 
-	- 32: [ISO](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/SHA512SUMS))
-	- 64: [ISO](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/SHA512SUMS))
+- Debian 
+	- 32: [Debian 8](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/debian-8.7.1-i386-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/i386/iso-dvd/SHA512SUMS))
+	- 64: [Debian 8](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-8.7.1-amd64-DVD-1.iso) ([sha](http://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/SHA512SUMS))
+	- 32: [Debian 9](https://cdimage.debian.org/cdimage/weekly-builds/i386/iso-dvd/debian-testing-i386-DVD-1.iso) ([sha](https://cdimage.debian.org/cdimage/weekly-builds/i386/iso-dvd/SHA256SUMS))
+	- 64: [Debian 9](https://cdimage.debian.org/cdimage/weekly-builds/amd64/iso-dvd/debian-testing-amd64-DVD-1.iso) ([sha](https://cdimage.debian.org/cdimage/weekly-builds/amd64/iso-dvd/SHA256SUMS))
 - Manjaro
 	- 32: [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-i686.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-i686.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-i686.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-i686.iso.sha1))
 	- 64: [KDE](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-kde-17.0-stable-x86_64.iso.sha1)) /  [XFCE](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso) ([sha](https://downloads.sourceforge.net/manjarolinux/manjaro-xfce-17.0-stable-x86_64.iso.sha1))
@@ -36,6 +38,13 @@ No caso de terem muitos usuários na fila da instalação, não há necessidade 
 ### Verificando integridade da ISO
 
 Quando baixamos arquivos grandes, é comum que alguns pacotes sejam perdidos no meio do caminho e o arquivo chegue corrompido. Isso é problemático principalmente para ISOs porque ele pode se mostrar corrompido já em uma fase final de instalação. Para verificar a integridade das imagens que você baixou, siga as instruções abaixo:
+
+#### Debian
+
+1. Baixe a chave da **Lista fácil de ISOS** no mesmo diretório que a imagem
+2. Abra o terminal e navegue até o diretório onde baixou ambos os arquivos
+3. Rode o comando: ``` sha256sum -c SHA256SUMS ```
+4. Verifique se a imagem baixada indicou `SUCESSO`
 
 #### Fedora
 
@@ -55,7 +64,7 @@ Se a saída indica que o arquivo é válido, ele está pronto para uso.
 1. Baixe a chave da **Lista fácil de ISOs** no mesmo diretório que a imagem
 2. Abra o terminal e navegue até o diretório onde baixou ambos os arquivos
 3. Verifique se o arquivo é válido:
-	- ````$ sha1sum -c manjaro*.sha1````
+	- ```$ sha1sum -c manjaro*.sha1```
 
 
 ### Copiando a ISO para o USB
